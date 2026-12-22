@@ -33,6 +33,7 @@
 #include <robin_hood.h>
 #include <string>
 #include <tuple>
+#include <thrust/tuple.h>
 #include <vector>
 
 namespace minkowski {
